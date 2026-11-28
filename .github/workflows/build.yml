@@ -1,0 +1,47 @@
+name: Build portable package
+
+# - Push a tag like v0.1.0      -> builds and publishes a normal GitHub Release
+# - "Run workflow" button        -> builds and publishes a pre-release "dev-<run number>" for testing
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Decide version
+        id: ver
+        shell: pwsh
+        run: |
+          if ($env:GITHUB_REF_TYPE -eq "tag") { $v = $env:GITHUB_REF_NAME; $pre = "false" }
+          else { $v = "dev-$env:GITHUB_RUN_NUMBER"; $pre = "true" }
+          "version=$v" >> $env:GITHUB_OUTPUT
+          "prerelease=$pre" >> $env:GITHUB_OUTPUT
+
+      - name: Build portable package
+        shell: pwsh
+        run: ./build/build.ps1 -Version "${{ steps.ver.outputs.version }}" -OutDir out
+
+      - name: Publish release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $v = "${{ steps.ver.outputs.version }}"
+          $files = (Get-ChildItem out).FullName
+          $notes = Get-Content .github/RELEASE_NOTES.md -Raw
+          $flags = @("--title", "ComfyUI-Wan $v", "--notes", $notes, "--target", $env:GITHUB_SHA)
+          if ("${{ steps.ver.outputs.prerelease }}" -eq "true") { $flags += "--prerelease" }
+          gh release create $v @files @flags
