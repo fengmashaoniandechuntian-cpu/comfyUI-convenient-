@@ -1,0 +1,203 @@
+{
+  "groups": [
+    {
+      "id": "wan22_5b",
+      "title": [
+        "Wan 2.2 视频（本地文生/图生视频）",
+        "Wan 2.2 video (local text/image-to-video)"
+      ],
+      "note": [
+        "阿里万相开源视频模型，中英文提示词都能用。8 GB 显卡生成一段 960×544 的短视频通常要几分钟。",
+        "Alibaba's open video model; Chinese and English prompts both work. A short 960×544 clip takes a few minutes on an 8 GB GPU."
+      ],
+      "page": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+      "license": "Apache-2.0",
+      "files": [
+        {
+          "name": "wan2.2_ti2v_5B_fp16.safetensors",
+          "folder": "diffusion_models",
+          "size": 9999658848,
+          "sha256": "456f901338bd9eadbded3828b819109a9b68e8a525ca5cf8d0049a69fcfeca1e",
+          "role": [
+            "主模型",
+            "Diffusion model"
+          ],
+          "sources": [
+            "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors",
+            "https://www.modelscope.cn/models/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/master/split_files/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors"
+          ]
+        },
+        {
+          "name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "folder": "text_encoders",
+          "size": 6735906897,
+          "sha256": "c3355d30191f1f066b26d93fba017ae9809dce6c627dda5f6a66eaa651204f68",
+          "role": [
+            "文字编码器",
+            "Text encoder"
+          ],
+          "sources": [
+            "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+            "https://www.modelscope.cn/models/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/master/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors"
+          ]
+        },
+        {
+          "name": "wan2.2_vae.safetensors",
+          "folder": "vae",
+          "size": 1409400960,
+          "sha256": "e40321bd36b9709991dae2530eb4ac303dd168276980d3e9bc4b6e2b75fed156",
+          "role": [
+            "VAE 解码器",
+            "VAE"
+          ],
+          "sources": [
+            "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/vae/wan2.2_vae.safetensors",
+            "https://www.modelscope.cn/models/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/master/split_files/vae/wan2.2_vae.safetensors"
+          ]
+        }
+      ],
+      "type": "video",
+      "vram": [
+        "建议 8 GB 显存以上",
+        "8 GB VRAM or more"
+      ],
+      "page_cn": "https://www.modelscope.cn/models/Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+      "templates": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "z_image_turbo",
+      "type": "image",
+      "title": [
+        "Z-Image Turbo 图片（写实、支持中文提示词）",
+        "Z-Image Turbo images (photoreal, Chinese prompts)"
+      ],
+      "note": [
+        "阿里通义开源图片模型，写实风格强，能直接看懂中文提示词，图里也能写中文字。8 步出图，8 GB 显卡一张图大约几十秒。",
+        "Alibaba Tongyi open image model: strong photorealism, understands Chinese prompts and can render Chinese text. 8 steps per image."
+      ],
+      "vram": [
+        "建议 8 GB 显存以上，内存 16 GB 以上",
+        "8 GB VRAM and 16 GB RAM or more"
+      ],
+      "page": "https://huggingface.co/Comfy-Org/z_image_turbo",
+      "page_cn": "https://www.modelscope.cn/models/Comfy-Org/z_image_turbo",
+      "license": "Apache-2.0",
+      "templates": [
+        "5"
+      ],
+      "files": [
+        {
+          "name": "z_image_turbo_int8_convrot.safetensors",
+          "folder": "diffusion_models",
+          "size": 6201001296,
+          "sha256": "be517ebd47c912a5626a588e1aeea43e6be4a43c0cdcd2b48a2a780d9f358635",
+          "role": [
+            "主模型（8 位压缩版）",
+            "Diffusion model (int8)"
+          ],
+          "sources": [
+            "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/diffusion_models/z_image_turbo_int8_convrot.safetensors",
+            "https://www.modelscope.cn/models/Comfy-Org/z_image_turbo/resolve/master/split_files/diffusion_models/z_image_turbo_int8_convrot.safetensors"
+          ]
+        },
+        {
+          "name": "qwen_3_4b_fp8_mixed.safetensors",
+          "folder": "text_encoders",
+          "size": 5631994051,
+          "sha256": "72450b19758172c5a7273cf7de729d1c17e7f434a104a00167624cba94f68f15",
+          "role": [
+            "文字编码器",
+            "Text encoder"
+          ],
+          "sources": [
+            "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/text_encoders/qwen_3_4b_fp8_mixed.safetensors",
+            "https://www.modelscope.cn/models/Comfy-Org/z_image_turbo/resolve/master/split_files/text_encoders/qwen_3_4b_fp8_mixed.safetensors"
+          ]
+        },
+        {
+          "name": "ae.safetensors",
+          "folder": "vae",
+          "size": 335304388,
+          "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38",
+          "role": [
+            "VAE 解码器",
+            "VAE"
+          ],
+          "sources": [
+            "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors",
+            "https://www.modelscope.cn/models/Comfy-Org/z_image_turbo/resolve/master/split_files/vae/ae.safetensors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anima_turbo",
+      "type": "image",
+      "title": [
+        "Anima Turbo 图片（二次元动漫）",
+        "Anima Turbo images (anime)"
+      ],
+      "note": [
+        "专门画动漫插画的模型，体积小、速度快（8 GB 显卡几秒一张）。提示词需要用英文，可以用 Danbooru 标签。仅限非商业使用模型本身，生成的图片可以商用。",
+        "Anime/illustration model, small and fast. Prompts must be English (Danbooru tags work). Model license is non-commercial; generated images may be used commercially."
+      ],
+      "vram": [
+        "6 GB 显存即可",
+        "6 GB VRAM is enough"
+      ],
+      "page": "https://huggingface.co/circlestone-labs/Anima",
+      "page_cn": "https://www.modelscope.cn/models/circlestone-labs/Anima",
+      "license": "CircleStone Labs Non-Commercial",
+      "templates": [
+        "6"
+      ],
+      "files": [
+        {
+          "name": "anima-turbo-v1.1.safetensors",
+          "folder": "diffusion_models",
+          "size": 4182230656,
+          "sha256": "fba11953276b57edf59d1dc4f1857ac05aa079c56f982b4d7c20298d57d3f7eb",
+          "role": [
+            "主模型",
+            "Diffusion model"
+          ],
+          "sources": [
+            "https://huggingface.co/circlestone-labs/Anima/resolve/main/split_files/diffusion_models/anima-turbo-v1.1.safetensors",
+            "https://www.modelscope.cn/models/circlestone-labs/Anima/resolve/master/split_files/diffusion_models/anima-turbo-v1.1.safetensors"
+          ]
+        },
+        {
+          "name": "qwen_3_06b_base.safetensors",
+          "folder": "text_encoders",
+          "size": 1192135096,
+          "sha256": "cd2a512003e2f9f3cd3c32a9c3573f820bb28c940f73c57b1ddaa983d9223eba",
+          "role": [
+            "文字编码器",
+            "Text encoder"
+          ],
+          "sources": [
+            "https://huggingface.co/circlestone-labs/Anima/resolve/main/split_files/text_encoders/qwen_3_06b_base.safetensors",
+            "https://www.modelscope.cn/models/circlestone-labs/Anima/resolve/master/split_files/text_encoders/qwen_3_06b_base.safetensors"
+          ]
+        },
+        {
+          "name": "qwen_image_vae.safetensors",
+          "folder": "vae",
+          "size": 253806246,
+          "sha256": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f",
+          "role": [
+            "VAE 解码器",
+            "VAE"
+          ],
+          "sources": [
+            "https://huggingface.co/circlestone-labs/Anima/resolve/main/split_files/vae/qwen_image_vae.safetensors",
+            "https://www.modelscope.cn/models/circlestone-labs/Anima/resolve/master/split_files/vae/qwen_image_vae.safetensors"
+          ]
+        }
+      ]
+    }
+  ]
+}

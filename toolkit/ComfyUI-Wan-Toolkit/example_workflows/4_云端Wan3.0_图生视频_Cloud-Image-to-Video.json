@@ -1,0 +1,219 @@
+{
+  "id": "eb1f5725-8ef3-4a3a-bbf5-4da1e387d876",
+  "revision": 1,
+  "last_node_id": 14,
+  "last_link_id": 8,
+  "nodes": [
+    {
+      "id": 5,
+      "type": "Wan3BailianVideo",
+      "pos": [
+        380,
+        80
+      ],
+      "size": [
+        520,
+        440
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "first_frame",
+          "type": "IMAGE",
+          "link": 3
+        },
+        {
+          "name": "last_frame",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            4
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "Wan3BailianVideo"
+      },
+      "widgets_values": [
+        "wan3.0-video",
+        "【基础设定】\n以输入图片为首帧，严格延续角色外貌、服装、光线和画风。全程无音乐、无字幕、无旁白。\n\n【氛围与画质】\n保留首帧的色彩和光影。镜头缓慢向主体推进，全程一个连续镜头。\n\n【画面内容】\n00:00–00:02 保持首帧构图，角色自然眨眼一次，肩部随呼吸轻微起伏。\n00:02–00:05 镜头继续缓慢推进，角色微微抬眼看向镜头，最后稳定停住。背景保持一致。",
+        "480P",
+        "adaptive",
+        5,
+        false,
+        false,
+        42,
+        false
+      ],
+      "widgets_values_named": {
+        "model": "wan3.0-video",
+        "model.prompt": "Generate a 5-second, 16:9 video using the input image as the first frame: a giant black beetle carrying bundled cargo and a hooded rider strides steadily across a slope carpeted in bright red moss, passing through a mist-shrouded alien fantasy landscape.\n\nMotion (keep the composition and subjects unchanged, animate only these elements):\n- The beetle's six segmented legs step alternately, pressing soft dents into the fluffy red moss, its body bobbing gently with each stride; its huge antennae sway slightly as it probes the air\n- The rider's robe drifts backward in the oncoming wind, the long staff staying pointed forward\n- The bundled cargo bobs gently with each step, ropes swaying\n- The mist ahead surges slowly and parts as the beetle pushes through, wisps flowing between its legs; fine spores and particles drift in the air above the red moss\n- The fog over the rocky peaks in the background rolls slowly\n\nCamera: keep the original side view with a slight low angle, slow lateral tracking shot following the beetle's forward motion, moving steadily from left to right across 5 seconds; no cuts, no rotation.\n\nAudio design: layered ambience: the dull thud of beetle feet on moss, soft rustle of drifting mist, distant wind through the valley, faint creak of shell joints; no dialogue, no music or a single restrained low string note.\n\nNegative constraints: do not change the subjects' shapes or the composition, no new characters, no text, no subtitles, no black frames, no camera shake, no excessive distortion.",
+        "model.resolution": "720P",
+        "model.ratio": "adaptive",
+        "model.duration": "auto",
+        "model.audio": true,
+        "model.prompt_extend": true,
+        "seed": 1032549103,
+        "control_after_generate": "randomize",
+        "watermark": false
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 6,
+      "type": "LoadImage",
+      "pos": [
+        48,
+        80
+      ],
+      "size": [
+        290,
+        350
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            3
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0",
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "beetle_rider.png",
+        "upload": "image"
+      }
+    },
+    {
+      "id": 8,
+      "type": "SaveVideo",
+      "pos": [
+        950,
+        80
+      ],
+      "size": [
+        325,
+        170
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0"
+      },
+      "widgets_values": [
+        "Wan3.0/I2V",
+        "auto",
+        "auto",
+        "auto"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "video/Wan3.0",
+        "format": "auto",
+        "format.codec": "auto",
+        "codec": "auto"
+      }
+    },
+    {
+      "id": 9,
+      "type": "MarkdownNote",
+      "pos": [
+        48,
+        485
+      ],
+      "size": [
+        330,
+        330
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {},
+      "widgets_values": [
+        "## 云端万相 3.0 图生视频 · Cloud image-to-video\n\n**中文**\n1. 第一次使用：左侧「Wan 工具箱」里填好 API Key 和业务空间 ID。\n2. 在左边「加载图像」上传首帧图片，按需修改提示词（描述图片怎么动）。\n3. 需要指定结尾画面时，再加一个「加载图像」连到 last_frame。\n4. 点 **运行**。**每次运行都会在阿里云计费。** 成片在 `output/Wan3.0`。\n\n**English**\n1. First time: enter the API key and Workspace ID in the \"Wan Toolkit\" sidebar.\n2. Upload the first frame in \"Load Image\" and describe the motion.\n3. Optional: connect another \"Load Image\" to last_frame for the ending frame.\n4. Click **Run**. **Every run is billed by Alibaba Cloud.**\n"
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    }
+  ],
+  "links": [
+    [
+      3,
+      6,
+      0,
+      5,
+      0,
+      "IMAGE"
+    ],
+    [
+      4,
+      5,
+      0,
+      8,
+      0,
+      "VIDEO"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.75,
+      "offset": [
+        525.3333333333334,
+        40.0
+      ]
+    },
+    "frontendVersion": "1.49.6",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}

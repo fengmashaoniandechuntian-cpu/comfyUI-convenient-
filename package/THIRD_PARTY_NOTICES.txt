@@ -1,0 +1,22 @@
+ComfyUI-Wan bundles the following third-party software. Each keeps its own license.
+ComfyUI-Wan 安装包包含以下第三方软件，各自遵循其许可证。
+
+ComfyUI                      GPL-3.0          https://github.com/Comfy-Org/ComfyUI
+  (ComfyUI\LICENSE)
+Python (python-build-standalone build)  PSF License + bundled libs  https://github.com/astral-sh/python-build-standalone
+  (python_embeded\LICENSE.txt)
+PyTorch / torchvision /      BSD-3-Clause     https://pytorch.org/
+  torchaudio (includes NVIDIA CUDA runtime libraries under the NVIDIA license terms)
+Other Python packages        various          see python_embeded\Lib\site-packages\*.dist-info
+Microsoft Edge WebView2 SDK  BSD-style (Microsoft)  https://www.nuget.org/packages/Microsoft.Web.WebView2
+  (Microsoft.Web.WebView2.Core.dll, Microsoft.Web.WebView2.WinForms.dll, WebView2Loader.dll)
+
+Models are NOT included. They are downloaded by the user from their official pages and are
+covered by their own licenses:
+  Wan 2.2 TI2V 5B   Apache-2.0
+  Z-Image Turbo     Apache-2.0
+  Anima             CircleStone Labs Non-Commercial License (the model may not be used commercially;
+                    images you generate may be) - https://huggingface.co/circlestone-labs/Anima
+模型文件不包含在安装包中，由用户从官方页面下载，遵循各自的许可证：
+  Wan 2.2 TI2V 5B：Apache-2.0；Z-Image Turbo：Apache-2.0；
+  Anima：CircleStone Labs 非商业许可（模型本身不可商用，生成的图片可以商用）。

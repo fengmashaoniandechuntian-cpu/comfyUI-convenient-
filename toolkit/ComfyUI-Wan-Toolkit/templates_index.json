@@ -1,0 +1,27 @@
+{
+  "sections": [
+    {"title": ["🖼 图片（本地生成，免费）", "🖼 Images (local, free)"], "items": ["5", "6"]},
+    {"title": ["🎬 视频（本地生成，免费）", "🎬 Videos (local, free)"], "items": ["1", "2"]},
+    {"title": ["☁ 视频（阿里云云端生成，按次付费，不需要好显卡）", "☁ Videos (Alibaba Cloud, pay per use, no GPU needed)"], "items": ["3", "4"]}
+  ],
+  "templates": [
+    {"id": "1", "file": "1_本地Wan2.2_文生视频_Local-Text-to-Video.json", "kind": "local", "group": "wan22_5b",
+     "title": ["文字 → 视频（Wan 2.2）", "Text → video (Wan 2.2)"],
+     "desc": ["写一段话描述画面，生成几秒钟的短视频。中文提示词可以。", "Describe a scene in words and get a short clip."]},
+    {"id": "2", "file": "2_本地Wan2.2_图生视频_Local-Image-to-Video.json", "kind": "local", "group": "wan22_5b",
+     "title": ["图片 → 视频（Wan 2.2）", "Image → video (Wan 2.2)"],
+     "desc": ["上传一张图片，让图里的内容动起来。", "Upload a picture and bring it to life."]},
+    {"id": "3", "file": "3_云端Wan3.0_文生视频_Cloud-Text-to-Video.json", "kind": "cloud",
+     "title": ["文字 → 视频（云端万相 3.0）", "Text → video (cloud Wan 3.0)"],
+     "desc": ["画质更高，不占电脑显卡；每次生成在阿里云扣费。", "Higher quality, runs in the cloud; billed per run."]},
+    {"id": "4", "file": "4_云端Wan3.0_图生视频_Cloud-Image-to-Video.json", "kind": "cloud",
+     "title": ["图片 → 视频（云端万相 3.0）", "Image → video (cloud Wan 3.0)"],
+     "desc": ["上传首帧图片，云端生成视频；每次生成在阿里云扣费。", "Upload a first frame; billed per run."]},
+    {"id": "5", "file": "5_本地Z-Image_文生图_Local-Text-to-Image.json", "kind": "local", "group": "z_image_turbo",
+     "title": ["文字 → 图片（Z-Image，写实）", "Text → image (Z-Image, photoreal)"],
+     "desc": ["直接用中文描述，生成照片级图片，图里还能写中文字。", "Write in Chinese or English; photoreal images, can render text."]},
+    {"id": "6", "file": "6_本地Anima_动漫文生图_Local-Anime-Image.json", "kind": "local", "group": "anima_turbo",
+     "title": ["文字 → 动漫图（Anima）", "Text → anime image (Anima)"],
+     "desc": ["二次元插画，几秒一张。提示词需要用英文。", "Anime illustrations in seconds. English prompts only."]}
+  ]
+}
