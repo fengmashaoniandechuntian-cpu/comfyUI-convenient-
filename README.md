@@ -10,6 +10,11 @@ ComfyUI-Wan 是 [ComfyUI](https://github.com/Comfy-Org/ComfyUI) 的 Windows 免�
 
 ![第一次打开的样子](docs/images/first-run.png)
 
+> 📌 **关于版本**：本整合包基于 **ComfyUI v0.37.0**（前端 1.52.7）修改而成。ComfyUI 官方已有更新的版本，
+> 这里**特意没有跟进**：预设模板、侧边栏工具箱和下载器都是在 v0.37.0 上逐项测试过的，先保证"能稳定用"。
+> 后续会单独升级并重新测试后再发布新版本。
+> *Based on ComfyUI v0.37.0 (frontend 1.52.7). Newer upstream releases exist; this package intentionally stays on the tested version and will be upgraded in a later release.*
+
 ---
 
 ## ✨ 能做什么
@@ -149,7 +154,7 @@ ComfyUI-Wan\
 
 ## 🧭 熟练以后
 
-这就是完整的原版 ComfyUI（当前为 v0.37.0），所有功能都可以用：
+这就是完整的原版 ComfyUI（本包基于 v0.37.0，不是最新版），所有功能都可以用：
 
 - 顶部菜单的 **「模板」** 里有官方几百个工作流（图片编辑、放大、3D、音频……），缺的模型按提示下载到 `models` 对应文件夹即可。
 - 双击画布空白处可以搜索并添加节点，自己连线搭工作流。

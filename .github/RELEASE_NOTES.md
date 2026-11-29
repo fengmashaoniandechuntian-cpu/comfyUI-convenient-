@@ -1,3 +1,10 @@
+## 关于版本 / Base version
+
+本整合包基于 **ComfyUI v0.37.0**（前端 1.52.7）修改而成，**不是最新版**。预设模板、工具箱和下载器都在这个版本上测试过，所以暂时没有跟进官方更新；之后会升级并重新测试后再发新版本。
+Built on **ComfyUI v0.37.0** (frontend 1.52.7), not the latest upstream release. Templates, toolbox and downloader were tested on this version; an upgrade will follow after re-testing.
+
+---
+
 ## 下载说明 / How to download
 
 - **只有一个 `.7z` 文件**：下载它。**有 `.7z.001`、`.7z.002`… 多个分卷**：全部下载到同一个文件夹。
